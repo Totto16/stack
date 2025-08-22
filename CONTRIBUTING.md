@@ -349,7 +349,7 @@ Stack aims to depend on well-known packages. The specific versions on which it
 depends at any time are specified by `package.yaml` and `stack.yaml`. It does
 not aim to be compatible with more than one version of the `Cabal` package at
 any time. At the time of writing (August 2025) the package versions are
-primarily ones in Stackage snapshot LTS Haskell 24.4 (for GHC 9.10.2) and
+primarily ones in Stackage snapshot LTS Haskell 24.6 (for GHC 9.10.2) and
 `pantry-0.11.0`.
 
 A Stack executable makes use of Cabal (the library) through a small 'Setup'
