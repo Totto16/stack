@@ -5,9 +5,16 @@
 
 packages:
 - completed:
-    hackage: pantry-0.11.0@sha256:d23aad04f560280264bde7a8d20ed158a668c037c303dc00793d8af61176c491,7542
+    hackage: hpack-0.38.2@sha256:26bc63ea8d430e754e7de1c05a39bd7694901015f6d17fd96420dd2b149b8de2,5212
     pantry-tree:
-      sha256: 0b8e1d77c3ea3d95a544fadfeaa4c92ec63c581f778fd65036395eaa021686c2
+      sha256: 444e84d48497c61a5e3e59fc15ebbc97e576a9f014ae283021063cee3cf2e845
+      size: 3798
+  original:
+    hackage: hpack-0.38.2@sha256:26bc63ea8d430e754e7de1c05a39bd7694901015f6d17fd96420dd2b149b8de2,5212
+- completed:
+    hackage: pantry-0.11.0@sha256:2dd0fd7e08f9c1464a993e288cba1128479f79e4b0c7977e5c1c26a68941127e,7911
+    pantry-tree:
+      sha256: a491bcbf56eb0b05efb7bc213a19d548ca19dffb2d3ea92d1de3ce2bc1d44b91
       size: 2722
   original:
     hackage: pantry-0.11.0@sha256:d23aad04f560280264bde7a8d20ed158a668c037c303dc00793d8af61176c491,7542
