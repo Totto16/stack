@@ -17,10 +17,10 @@ packages:
       sha256: a491bcbf56eb0b05efb7bc213a19d548ca19dffb2d3ea92d1de3ce2bc1d44b91
       size: 2722
   original:
-    hackage: pantry-0.11.0@sha256:d23aad04f560280264bde7a8d20ed158a668c037c303dc00793d8af61176c491,7542
+    hackage: pantry-0.11.0@sha256:2dd0fd7e08f9c1464a993e288cba1128479f79e4b0c7977e5c1c26a68941127e,7911
 snapshots:
 - completed:
     sha256: 473840099b95facf73ec72dcafe53a2487bfadeceb03a981a19e16469503a342
     size: 726266
     url: https://raw.githubusercontent.com/commercialhaskell/stackage-snapshots/master/lts/24/6.yaml
-  original: lts-24.6
+  original: lts-24.18
